@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Developer contact information and WeChat QR code."
+    >
+    <title>Developer Contact | 开发者联系</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --canvas: #f6f8fa;
+        --surface: #ffffff;
+        --ink: #1f2328;
+        --muted: #57606a;
+        --line: #d0d7de;
+        --accent: #0969da;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        min-height: 100vh;
+        margin: 0;
+        background: var(--canvas);
+        color: var(--ink);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans SC",
+          "Microsoft YaHei", sans-serif;
+      }
+
+      main {
+        width: min(100% - 32px, 680px);
+        margin: 0 auto;
+        padding: 72px 0;
+      }
+
+      article {
+        overflow: hidden;
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        box-shadow: 0 1px 3px rgba(31, 35, 40, 0.08);
+      }
+
+      .copy {
+        padding: 40px 48px 32px;
+        border-bottom: 1px solid var(--line);
+      }
+
+      h1 {
+        margin: 0;
+        font-size: 32px;
+        font-weight: 650;
+        line-height: 1.25;
+        letter-spacing: 0;
+      }
+
+      .lead {
+        max-width: 570px;
+        margin: 24px 0 0;
+        color: var(--ink);
+        font-size: 18px;
+        line-height: 1.55;
+      }
+
+      .zh-copy {
+        margin: 16px 0 0;
+        color: var(--muted);
+        font-size: 16px;
+        line-height: 1.65;
+      }
+
+      .qr-area {
+        display: grid;
+        justify-items: center;
+        padding: 40px 48px 48px;
+      }
+
+      .qr-area img {
+        display: block;
+        width: min(100%, 430px);
+        height: auto;
+        border: 1px solid var(--line);
+        border-radius: 4px;
+      }
+
+      .scan-note {
+        max-width: 430px;
+        margin: 20px 0 0;
+        color: var(--muted);
+        font-size: 14px;
+        line-height: 1.5;
+        text-align: center;
+      }
+
+      .notice {
+        max-width: 430px;
+        margin: 12px 0 0;
+        padding: 12px 14px;
+        border-left: 3px solid var(--accent);
+        background: #ddf4ff;
+        color: #0550ae;
+        font-size: 14px;
+        line-height: 1.55;
+      }
+
+      .notice strong {
+        font-weight: 650;
+      }
+
+      a {
+        color: var(--accent);
+      }
+
+      @media (max-width: 560px) {
+        main {
+          width: min(100% - 24px, 680px);
+          padding: 24px 0;
+        }
+
+        .copy,
+        .qr-area {
+          padding-right: 24px;
+          padding-left: 24px;
+        }
+
+        .copy {
+          padding-top: 32px;
+          padding-bottom: 24px;
+        }
+
+        .qr-area {
+          padding-top: 28px;
+          padding-bottom: 32px;
+        }
+
+        h1 {
+          font-size: 27px;
+        }
+
+        .lead {
+          font-size: 17px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <article aria-labelledby="contact-title">
+        <div class="copy">
+          <h1 id="contact-title">Developer Contact<br>开发者联系</h1>
+          <p class="lead">
+            For bugs, feature suggestions and project discussions, please create a
+            GitHub Issue first.
+          </p>
+          <p class="zh-copy">项目问题优先提交 GitHub Issue：</p>
+        </div>
+        <div class="qr-area">
+          <img
+            src="assets/wechat-qrcode.jpg"
+            alt="Cherys 的微信二维码，请使用微信扫一扫添加好友"
+          >
+          <p class="scan-note">
+            Scan the QR code with WeChat to add me as a friend for further private
+            communication.
+          </p>
+          <p class="notice">
+            <strong>Note:</strong> Please state your project‑related purpose when
+            sending the friend request. 注意：发送好友申请时请备注项目来意。
+          </p>
+        </div>
+      </article>
+    </main>
+  </body>
+</html>
