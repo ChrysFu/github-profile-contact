@@ -74,6 +74,16 @@
         line-height: 1.65;
       }
 
+      .copy a {
+        color: #0550ae;
+        text-underline-offset: 0.18em;
+      }
+
+      .copy a:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 3px;
+      }
+
       .qr-area {
         display: grid;
         justify-items: center;
@@ -153,11 +163,12 @@
       <article aria-labelledby="contact-title">
         <div class="copy">
           <h1 id="contact-title">Developer Contact<br>开发者联系</h1>
-          <p class="lead">
-            For bugs, feature suggestions and project discussions, please create a
-            GitHub Issue first.
+          <p class="lead" lang="en">
+            For bugs, ideas or questions, choose a project from
+            <a href="https://github.com/ChrysFu?tab=repositories">my GitHub repositories</a>
+            and open an issue there first.
           </p>
-          <p class="zh-copy">项目问题优先提交 GitHub Issue：</p>
+          <p class="zh-copy">反馈问题或建议，请先从<a href="https://github.com/ChrysFu?tab=repositories">项目列表</a>选择对应仓库，再提交 Issue。</p>
         </div>
         <div class="qr-area">
           <img
